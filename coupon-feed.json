@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-10T05:51:37.733009+09:00",
+  "updatedAt": "2026-12-10T23:25:51.800181+09:00",
   "offers": [
     {
       "provider": "vpass",
@@ -8,7 +8,7 @@
       "rate": 10.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "vpass"
     },
     {
@@ -17,7 +17,7 @@
       "rate": 10.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "vpass"
     },
     {
@@ -26,7 +26,7 @@
       "rate": 1.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "vpass"
     },
     {
@@ -35,7 +35,7 @@
       "rate": 3.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "vpass"
     },
     {
@@ -44,7 +44,7 @@
       "rate": 10.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "vpass"
     },
     {
@@ -53,7 +53,7 @@
       "rate": 1.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "vpass"
     },
     {
@@ -62,7 +62,7 @@
       "rate": 2.5,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "vpass"
     },
     {
@@ -71,7 +71,7 @@
       "rate": 15.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "vpass"
     },
     {
@@ -80,7 +80,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -100,7 +100,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -120,7 +120,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -140,7 +140,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -160,7 +160,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -180,7 +180,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -200,7 +200,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -220,7 +220,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -240,7 +240,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -260,7 +260,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -280,7 +280,7 @@
       "aliases": [],
       "audience": "lyp",
       "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -307,7 +307,7 @@
       ],
       "audience": "lyp",
       "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -331,7 +331,7 @@
       "aliases": [],
       "audience": "lyp",
       "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -355,7 +355,7 @@
       "aliases": [],
       "audience": "lyp",
       "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -379,7 +379,7 @@
       "aliases": [],
       "audience": "lyp",
       "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -403,7 +403,7 @@
       "aliases": [],
       "audience": "lyp",
       "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -427,7 +427,7 @@
       "aliases": [],
       "audience": "lyp",
       "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -451,7 +451,7 @@
       "aliases": [],
       "audience": "lyp",
       "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -483,7 +483,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -502,7 +502,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -521,7 +521,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -540,7 +540,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -559,7 +559,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -578,7 +578,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -597,7 +597,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -616,7 +616,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -635,7 +635,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -654,7 +654,7 @@
       "title": "毎月10日 AEON Pay WAON POINT基本10倍",
       "paymentRoute": "対象店舗でAEON Payのスマホ決済",
       "requirements": "通常のイオングループ1.0%比較値に対する追加4.0%として、合計5.0%相当に補正。対象店舗・商品・支払方式を確認。",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "feedSource": "major-verified",
       "termsVerified": true,
       "rankable": true
@@ -673,42 +673,42 @@
   "sourceStatus": {
     "vpass": {
       "status": "ok",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "count": 8
     },
     "paypay-softbank": {
       "status": "ok",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "count": 10
     },
     "paypay-lyp": {
       "status": "ok",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "count": 8
     },
     "major-rakuten": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "count": 0
     },
     "major-dpay": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "count": 0
     },
     "major-aupay": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "count": 0
     },
     "major-aeonpay": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "count": 10
     },
     "major-famipay": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2026-12-10T05:51:37.733009+09:00",
+      "checkedAt": "2026-12-10T23:25:51.800181+09:00",
       "count": 0
     }
   },
