@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-01T08:33:03.782113+09:00",
+  "updatedAt": "2027-01-01T15:47:54.370200+09:00",
   "offers": [
     {
       "provider": "vpass",
@@ -8,7 +8,7 @@
       "rate": 10.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "feedSource": "vpass"
     },
     {
@@ -17,7 +17,7 @@
       "rate": 1.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "feedSource": "vpass"
     },
     {
@@ -26,7 +26,7 @@
       "rate": 3.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "feedSource": "vpass"
     },
     {
@@ -35,7 +35,7 @@
       "rate": 1.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "feedSource": "vpass"
     },
     {
@@ -44,7 +44,7 @@
       "rate": 2.5,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "feedSource": "vpass"
     },
     {
@@ -53,7 +53,7 @@
       "rate": 15.0,
       "sourceUrl": "https://www.smbc-card.com/camp/vcoupon/index.jsp",
       "note": "Vクーポン公開掲載。獲得済み・対象カードであることが必要",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "feedSource": "vpass"
     },
     {
@@ -62,7 +62,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -82,7 +82,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -102,7 +102,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -122,7 +122,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -142,7 +142,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -162,7 +162,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -182,7 +182,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -202,7 +202,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -222,7 +222,7 @@
       "aliases": [],
       "audience": "softbank",
       "sourceUrl": "https://paypay.ne.jp/event/super-paypay-coupon/",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "acquired": null,
       "minSpend": null,
       "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
@@ -235,6 +235,153 @@
       "paymentRoute": "",
       "termsVerified": false,
       "feedSource": "paypay-softbank"
+    },
+    {
+      "provider": "paypay",
+      "brand": "キッチンオリジン・オリジン弁当",
+      "aliases": [
+        "キッチンオリジン",
+        "オリジン弁当"
+      ],
+      "audience": "lyp",
+      "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
+      "acquired": null,
+      "minSpend": null,
+      "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
+      "id": "lyp-2027-01-01-4a9db519e549",
+      "title": "キッチンオリジン・オリジン弁当",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "rate": 5.0,
+      "maxBonus": 100,
+      "capScope": "transaction",
+      "maxUses": 1,
+      "termsVerified": true,
+      "termsSourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "paymentRoute": "対象店舗・決済のみ",
+      "requirements": "LYPプレミアム対象プランとYahoo! JAPAN IDのPayPay連携が必要。LINEMOは対象外。",
+      "feedSource": "paypay-lyp"
+    },
+    {
+      "provider": "paypay",
+      "brand": "コクミン",
+      "aliases": [],
+      "audience": "lyp",
+      "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
+      "acquired": null,
+      "minSpend": null,
+      "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
+      "id": "lyp-2027-01-01-a00d2c379a29",
+      "title": "コクミン",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "rate": 5.0,
+      "maxBonus": 100,
+      "capScope": "transaction",
+      "maxUses": 1,
+      "termsVerified": true,
+      "termsSourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "paymentRoute": "対象店舗・決済のみ",
+      "requirements": "LYPプレミアム対象プランとYahoo! JAPAN IDのPayPay連携が必要。LINEMOは対象外。",
+      "feedSource": "paypay-lyp"
+    },
+    {
+      "provider": "paypay",
+      "brand": "サンマルクカフェ",
+      "aliases": [],
+      "audience": "lyp",
+      "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
+      "acquired": null,
+      "minSpend": null,
+      "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
+      "id": "lyp-2027-01-01-d27cf27720ec",
+      "title": "サンマルクカフェ",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "rate": 5.0,
+      "maxBonus": 100,
+      "capScope": "transaction",
+      "maxUses": 1,
+      "termsVerified": true,
+      "termsSourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "paymentRoute": "対象店舗・決済のみ",
+      "requirements": "LYPプレミアム対象プランとYahoo! JAPAN IDのPayPay連携が必要。LINEMOは対象外。",
+      "feedSource": "paypay-lyp"
+    },
+    {
+      "provider": "paypay",
+      "brand": "松屋フーズ",
+      "aliases": [],
+      "audience": "lyp",
+      "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
+      "acquired": null,
+      "minSpend": null,
+      "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
+      "id": "lyp-2027-01-01-ccedbd43bc29",
+      "title": "松屋フーズ",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "rate": 5.0,
+      "maxBonus": 100,
+      "capScope": "transaction",
+      "maxUses": 1,
+      "termsVerified": true,
+      "termsSourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "paymentRoute": "対象店頭のみ・松弁ネット/モバイルオーダー等対象外",
+      "requirements": "LYPプレミアム対象プランとYahoo! JAPAN IDのPayPay連携が必要。LINEMOは対象外。",
+      "feedSource": "paypay-lyp"
+    },
+    {
+      "provider": "paypay",
+      "brand": "モスバーガー (1/4から)",
+      "aliases": [],
+      "audience": "lyp",
+      "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
+      "acquired": null,
+      "minSpend": null,
+      "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
+      "id": "lyp-2027-01-01-5b1b52049f2d",
+      "title": "モスバーガー (1/4から)",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "rate": 5.0,
+      "maxBonus": 100,
+      "capScope": "transaction",
+      "maxUses": 1,
+      "termsVerified": true,
+      "termsSourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "paymentRoute": "対象店舗・決済のみ",
+      "requirements": "LYPプレミアム対象プランとYahoo! JAPAN IDのPayPay連携が必要。LINEMOは対象外。",
+      "feedSource": "paypay-lyp"
+    },
+    {
+      "provider": "paypay",
+      "brand": "吉野家",
+      "aliases": [],
+      "audience": "lyp",
+      "sourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
+      "acquired": null,
+      "minSpend": null,
+      "note": "事前獲得・対象店舗・商品・決済方法・残り利用枠はPayPayで確認。早期終了の場合あり。",
+      "id": "lyp-2027-01-01-0e9353412cf1",
+      "title": "吉野家",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "rate": 5.0,
+      "maxBonus": 100,
+      "capScope": "transaction",
+      "maxUses": 1,
+      "termsVerified": true,
+      "termsSourceUrl": "https://premium.yahoo.co.jp/benefit/coupon/paypay",
+      "paymentRoute": "対象店舗・決済のみ",
+      "requirements": "LYPプレミアム対象プランとYahoo! JAPAN IDのPayPay連携が必要。LINEMOは対象外。",
+      "feedSource": "paypay-lyp"
     }
   ],
   "sources": {
@@ -250,42 +397,42 @@
   "sourceStatus": {
     "vpass": {
       "status": "ok",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "count": 6
     },
     "paypay-softbank": {
       "status": "ok",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "count": 9
     },
     "paypay-lyp": {
       "status": "ok",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
-      "count": 0
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
+      "count": 6
     },
     "major-rakuten": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "count": 0
     },
     "major-dpay": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "count": 0
     },
     "major-aupay": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "count": 0
     },
     "major-aeonpay": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "count": 0
     },
     "major-famipay": {
       "status": "verified-structured-catalogue",
-      "checkedAt": "2027-01-01T08:33:03.782113+09:00",
+      "checkedAt": "2027-01-01T15:47:54.370200+09:00",
       "count": 0
     }
   },
